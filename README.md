@@ -9,4 +9,4 @@ A small standalone 3D scene-reconstruction editor that runs in the browser. One 
 ## Use
 
 - Open the live page, or open `index.html` locally in a browser.
-- To try the sample, load [`samples/scene-project.json`](samples/scene-project.json) with the editor's project-open button.
+- To try the sample, load [`samples/market-plaza.json`](samples/market-plaza.json) with the editor's project-open button.
